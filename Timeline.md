@@ -20,7 +20,7 @@
 * Writing pseduo-code and logical diagramming
 * Interactive debugging via C9 and Chrome
 
-### Week 3 -- JavaScript in the Browser
+## Week 3 -- JavaScript in the Browser
 
 * JavaScript Arrays and Objects (Chess)
 * Running JavaScript via `<script>`
@@ -29,7 +29,7 @@
 * Basic DOM traversal and manipulation with JS
 * Basic Event handlers: `onclick` etc
 
-### Week 4 -- The Responsive Web
+## Week 4 -- The Responsive Web
 
 * RWD, CSS media-queries, and mobile-first
 * CSS Preprocessors & Frameworks: Bootstrap, Bourbon / Neat
@@ -38,7 +38,7 @@
 * Progressive Enhancements via JavaScript
 * 1st Big Group Project: Github Profile (HTML+CSS)
 
-### Week 5 -- Welcome to jQuery!
+## Week 5 -- Welcome to jQuery!
 
 * Basic XHR via `jQuery.get()`
 * Basic Event registration with `jQuery.on()`
@@ -49,7 +49,7 @@
 * Github Profile via Github API
 * DOM traversal and manipulation with jQuery
 
-### Week 6 -- jQuery Advanced
+## Week 6 -- jQuery Advanced
 
 * Advanced XHR via `jQuery.post()` and `jQuery.ajax()`
 * More API Gymnastics with `POST`, `PUT`, `DELETE`
@@ -58,7 +58,7 @@
 * Ajax Comments via Github API
 * 2nd Big Group Project: API Mashup!
 
-### Week 7 -- Welcome to Angular JS!
+## Week 7 -- Welcome to Angular JS!
 
 * Modules, Controllers, Expressions, and Dependency Injection
 * Github Profile via Angular JS + `$http`
@@ -67,7 +67,7 @@
 * Rapid Prototyping: Product Catalog with Reviews
 * Rapid Prototyping: TodoMVC
 
-### Week 8 -- Welcome to Firebase!
+## Week 8 -- Welcome to Firebase!
 
 * TDD with Karma, Mocha, and Chai
 * Refactoring to Services and Directives
@@ -75,7 +75,7 @@
 * Refactoring: TodoMVC backed by Firebase via AngularFire
 * Refactoring: Product Catalog backed by Firebase
 
-### Week 9 -- It's all about Production
+## Week 9 -- It's all about Production
 
 * Production deployments
 * Concept reviews
