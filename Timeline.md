@@ -1,6 +1,6 @@
 # Curriculum Timeline
 
-## [Week 1](Timeline--Week-1) -- Intro to GitHub, HTML & CSS
+## [Week 1 -- Intro to GitHub, HTML & CSS](Timeline--Week-1)
 
 * Basic workflows with git & Github
 * Introduction to an IDE: [C9 IDE](http://c9.io)
