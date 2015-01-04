@@ -27,6 +27,10 @@
     * author and edit code
     * interact with git
     * live preview work
+* Using Chrome Developer Tools to:
+    * inspect and modify HTML and CSS
+    * extract URLs for images, fonts, etc
+    * add HTML, text, CSS properties and rules
 
 #### _I_ should build...
 
