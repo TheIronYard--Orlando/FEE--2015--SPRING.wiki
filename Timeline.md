@@ -9,12 +9,13 @@
 * HTML5 Boilerplate, Google Web Starter Kit
 * Intro to Chrome Developer Tools
 
-## Week 2 -- Intro to Programming, JavaScript, TDD
+## [Week 2 -- Intro to Programming, JavaScript, TDD](Timeline--Week-2)
 
 * Intro to Programming:
     * Basic Types, Variables, and Operators
     * Conditionals and Loops
     * Functions and Callbacks
+    * Arrays and Objects (Chess)
 * Running JavaScript via `node`
 * Basic TDD with `node.assert`
 * Writing pseduo-code and logical diagramming
@@ -22,7 +23,6 @@
 
 ## Week 3 -- JavaScript in the Browser
 
-* JavaScript Arrays and Objects (Chess)
 * Running JavaScript via `<script>`
 * Managing dependencies with `bower`
 * More TDD with `javascript-koans`, `mocha` and `chai`
