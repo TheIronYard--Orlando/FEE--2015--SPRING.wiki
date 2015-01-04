@@ -32,6 +32,8 @@
     * extract URLs for images, fonts, etc
     * add HTML, text, CSS properties and rules
 
+### Projects
+
 #### _I_ should build...
 
 * A [MF'g Website](http://motherfuckingwebsite.com) with content from [The TIY-Orlando Blog](http://orlando.theironyard.com)
