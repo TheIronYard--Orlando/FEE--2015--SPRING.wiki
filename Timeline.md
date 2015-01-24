@@ -16,7 +16,6 @@
 * [ ] CSS Transitions
 * [X] Responsive vs Adaptive
 * ~~Progressive Enhancements via JavaScript~~
-* ~~1st Big Group Project: Github Profile (HTML+CSS)~~ *see week 4*
 
 ## [Week 3 -- Intro to Programming, JavaScript, TDD](Timeline--Week-2)
 
@@ -36,7 +35,7 @@
 * [ ] In-depth Arrays and Objects
 * [ ] Collection Iteration with Lodash
 * [ ] JavaScript Templating via Lodash
-* [ ] API Gymnastics LITE: canned data
+* [ ] API Gymnastics LITE: Github Data?
 * [ ] Running JavaScript via `<script>`
 * [ ] Managing dependencies with `bower`
 * ~~More TDD with `javascript-koans`, `mocha` and `chai`~~ *week 3*
@@ -46,7 +45,7 @@
   * `parentElement`
   * `children`
 * [ ] Basic Event handlers: `onclick`
-* [ ] Github Profile LITE (HTML + CSS)
+* [ ] 1st Big Group Project: Github Profile LITE (HTML + CSS)
 
 ## Week 5 -- Welcome to jQuery!
 
