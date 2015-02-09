@@ -56,6 +56,10 @@
   * **BEAST MODE:** get location from [geolocation API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation/Using_geolocation)
   * **NIGHTMARE MODE:** graph of temp changes maybe via [Highcharts](http://www.highcharts.com/)?
 
+### Links
+
+* [Sass Compatibility Table](http://sass-compatibility.github.io/)
+
 ## Wednesday
 
 * [ ] **Homework Review** (~1h)
