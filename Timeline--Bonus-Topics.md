@@ -35,7 +35,26 @@ Earmarked for Weeks 9 & 10, these can be delivered by pretty much anyone: other 
   * [Google Closure Compiler](https://developers.google.com/closure/compiler/)
   * [ASM.js](http://asmjs.org/)
 
-## Documenation Trumps All
+## Documentaion Trumps All
 
-* Docblocks
+* What is documentation? Why document?
+* [JSDoc](https://github.com/jsdoc3/jsdoc)
 * [Docco](http://jashkenas.github.io/docco/)
+* [Literate Programming](https://github.com/jostylr/literate-programming)
+
+## Server-Side JavaScript (NodeJS)
+
+* What is Node JS?
+* What is "event-driven"...?
+* What is "non-blocking I/O"...?
+* `require()`/`module`/`exports`
+* Express JS / Connect
+* Routes & Middleware
+
+## Modular JavaScript
+
+* What is a module? Why modularize?
+* Require JS & AMD
+* Browserify & Watchify
+* Duo JS
+
